@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gacha System - History Tracker</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <nav class="map-navigation">
+    <button onclick="switchMap('home')">🏠 Town (Home)</button>
+    <button onclick="switchMap('blacksmith')">⚔️ Blacksmith (Sword Gacha)</button>
+    <button onclick="switchMap('armory')">🛡️ Armory (Armor Gacha)</button>
+</nav>
+
+
+    <section id="map-home" class="game-map">
+    <h1>Welcome to the Town</h1>
+    <p>This is your base of operations.</p>
+</section>
+
+<section id="map-blacksmith" class="game-map" style="display: none;">
+    <h1>The Blacksmith</h1>
+    <div class="gacha-area">
+          <div class="action-bar">
+            <button id="pullBtn" class="btn-primary">Pull 1x (100 Gems)</button>
+            <button id="clearBtn" class="btn-secondary">Clear History</button>
+        </div>
+
+        <div class="history-section">
+            <h2>Gacha History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>Item Name</th>
+                        <th>Rarity</th>
+                        <th>Power</th>
+                    </tr>
+                </thead>
+                <tbody id="historyBody">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+<section id="map-armory" class="game-map" style="display: none;">
+    <h1>The Armory</h1>
+    <p>Armor Gacha coming soon...</p>
+</section>
+        
+      
+    </div>
+
+    <script src="/js/game.js"></script>
+</body>
+</html>

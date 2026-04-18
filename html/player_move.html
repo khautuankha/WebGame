@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/playermove.css">
+
+    <title>Player Movement Lesson</title>
+
+</head>
+
+<body>
+
+
+    <canvas id="gameCanvas" width="1200" height="600"></canvas>
+
+    <div class="controls-hint">
+        Use <b>W, A, S, D</b> or <b>Arrow Keys</b> to move the Player (Blue Square)
+    </div>
+
+    <div id="gachaOverlay"
+        style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,0.9); color: white; padding: 20px; border: 2px solid gold; border-radius: 10px; width: 80%; max-height: 80%; overflow-y: auto;">
+        <h2 style="color: gold; text-align: center;">💎 MYSTIC GACHA 💎</h2>
+
+        <div style="text-align: center; margin-bottom: 20px;">
+            <button id="pullBtn"
+                style="padding: 10px 20px; cursor: pointer; background: gold; border: none; font-weight: bold;">PULL
+                1x</button>
+            <button id="closeGacha"
+                style="padding: 10px 20px; cursor: pointer; background: #e74c3c; color: white; border: none; margin-left: 10px;">CLOSE
+                [X]</button>
+        </div>
+
+        <table style="width: 100%; border-collapse: collapse;">
+            <thead>
+                <tr style="border-bottom: 1px solid #555;">
+                    <th>Time</th>
+                    <th>Item</th>
+                    <th>Rarity</th>
+                    <th>Power</th>
+                </tr>
+            </thead>
+            <tbody id="historyBody" style="text-align: center;"></tbody>
+        </table>
+        <button id="clearBtn"
+            style="margin-top: 10px; background: none; color: #888; border: none; cursor: pointer; text-decoration: underline;">Clear
+            History</button>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+</body>
+
+</html>
